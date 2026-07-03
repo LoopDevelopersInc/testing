@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vercel Deployment Test</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    }
+
+    .card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      width: 90%;
+      max-width: 450px;
+    }
+
+    h1 {
+      color: #4f46e5;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    button {
+      padding: 12px 24px;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #3730a3;
+    }
+
+    #status {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #16a34a;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🚀 Vercel Deployment Test</h1>
+
+    <p>
+      Congratulations! If you're viewing this page, your project has been
+      deployed successfully on <strong>Vercel</strong>.
+    </p>
+
+    <button onclick="testDeployment()">
+      Test JavaScript
+    </button>
+
+    <div id="status"></div>
+
+    <footer>
+      Deploying from GitHub ✔️<br>
+      HTML + CSS + JavaScript ✔️
+    </footer>
+  </div>
+
+  <script>
+    function testDeployment() {
+      document.getElementById("status").innerHTML =
+        "✅ JavaScript is working! Deployment successful.<br><br>" +
+        "Current Time: " + new Date().toLocaleString();
+    }
+  </script>
+
+</body>
+</html>
